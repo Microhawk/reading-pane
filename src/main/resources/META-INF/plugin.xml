@@ -1,0 +1,21 @@
+<idea-plugin>
+    <id>io.github.microhawk.readingpane</id>
+    <name>Reading Pane</name>
+    <vendor url="https://github.com/Microhawk">Microhawk</vendor>
+    <description><![CDATA[
+        <p>Open a reading page in a central editor tab. Use document view to adjust reading width, zoom, background, and page opacity while preserving the website's rendering.</p>
+        <p>在中央编辑器标签阅读微信读书。文档视图支持调整阅读宽度、缩放、底色和页面不透明度。</p>
+    ]]></description>
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.jcef</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <fileEditorProvider implementation="io.github.microhawk.readingpane.ReadingEditorProvider"/>
+        <editorTabTitleProvider implementation="io.github.microhawk.readingpane.ReadingTabTitle"/>
+    </extensions>
+    <actions>
+        <action id="ReadingPane.Open" class="io.github.microhawk.readingpane.OpenReadingPane" text="Open Reading Pane">
+            <keyboard-shortcut keymap="$default" first-keystroke="alt W"/>
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

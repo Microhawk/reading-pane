@@ -1,0 +1,8 @@
+.gradle/
+.intellijPlatform/
+.kotlin/
+.idea/
+build/
+.signing/
+*.iml
+.DS_Store
