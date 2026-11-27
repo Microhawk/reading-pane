@@ -24,6 +24,7 @@ dependencies {
 kotlin { jvmToolchain(21) }
 
 tasks.jar { from("LICENSE") { into("META-INF") } }
+tasks.named("verifyPluginSignature") { dependsOn("signPlugin") }
 
 intellijPlatform {
     buildSearchableOptions = false
